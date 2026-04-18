@@ -3,18 +3,23 @@ const { DataTypes } = require('sequelize');
 module.exports = (sequelize) => {
   const VerificationLog = sequelize.define('VerificationLog', {
     id: {
-      type: DataTypes.UUID,
+      type: DataTypes.CHAR(36),
       defaultValue: DataTypes.UUIDV4,
       primaryKey: true,
     },
     certificate_id: {
-      type: DataTypes.UUID,
+      type: DataTypes.CHAR(36),
       allowNull: false,
       references: { model: 'certificates', key: 'id' },
+      onDelete: 'CASCADE',
+      onUpdate: 'CASCADE',
     },
     verified_by: {
-      type: DataTypes.UUID,
+      type: DataTypes.CHAR(36),
       allowNull: true,
+      references: { model: 'users', key: 'id' },
+      onDelete: 'SET NULL',
+      onUpdate: 'CASCADE',
       comment: 'User ID who triggered verification (null = public check)',
     },
     result: {
