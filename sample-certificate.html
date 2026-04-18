@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sample Certificate</title>
+  <style>
+    body { margin: 0; background: #f0ece4; display: flex; justify-content: center; align-items: center; min-height: 100vh; font-family: 'Georgia', serif; }
+    .cert {
+      width: 900px; height: 640px;
+      background: #fff;
+      border: 18px solid #b8860b;
+      outline: 4px solid #d4af37;
+      padding: 40px 60px;
+      box-sizing: border-box;
+      text-align: center;
+      position: relative;
+    }
+    .title { font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #888; margin-bottom: 6px; }
+    h1 { font-size: 42px; color: #b8860b; margin: 0 0 4px; }
+    .subtitle { font-size: 13px; letter-spacing: 3px; color: #aaa; margin-bottom: 30px; }
+    .body-text { font-size: 15px; color: #555; margin-bottom: 8px; }
+    .name { font-size: 36px; color: #222; font-style: italic; margin: 10px 0; border-bottom: 2px solid #d4af37; display: inline-block; padding: 0 30px 4px; }
+    .degree { font-size: 20px; color: #333; margin: 12px 0 4px; }
+    .institution { font-size: 16px; color: #555; margin-bottom: 16px; }
+    .meta { font-size: 13px; color: #777; margin-top: 20px; }
+    .cert-id { font-size: 13px; color: #999; margin-top: 8px; letter-spacing: 1px; }
+    .signatures { display: flex; justify-content: space-around; margin-top: 30px; }
+    .sig { text-align: center; }
+    .sig-line { border-top: 1px solid #555; width: 160px; margin: 0 auto 4px; }
+    .sig-title { font-size: 11px; color: #888; letter-spacing: 1px; text-transform: uppercase; }
+    .corner { position: absolute; font-size: 30px; color: #d4af37; opacity: 0.3; }
+    .tl { top: 10px; left: 16px; }
+    .tr { top: 10px; right: 16px; }
+    .bl { bottom: 10px; left: 16px; }
+    .br { bottom: 10px; right: 16px; }
+  </style>
+</head>
+<body>
+  <div class="cert">
+    <span class="corner tl">❧</span>
+    <span class="corner tr">❧</span>
+    <span class="corner bl">❧</span>
+    <span class="corner br">❧</span>
+
+    <div class="title">This is to certify that</div>
+    <h1>Certificate of Achievement</h1>
+    <div class="subtitle">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</div>
+
+    <div class="body-text">This is to certify that</div>
+    <div class="name">John Michael Smith</div>
+
+    <div class="body-text" style="margin-top:14px;">has successfully completed the</div>
+    <div class="degree">Bachelor of Computer Science</div>
+
+    <div class="body-text">awarded by</div>
+    <div class="institution">Springfield Technology University</div>
+
+    <div class="meta">Date Issued: June 15, 2024</div>
+    <div class="cert-id">Certificate No: CERT-2024-001</div>
+
+    <div class="signatures">
+      <div class="sig">
+        <div class="sig-line"></div>
+        <div class="sig-title">Registrar</div>
+      </div>
+      <div class="sig">
+        <div class="sig-line"></div>
+        <div class="sig-title">Dean of Faculty</div>
+      </div>
+      <div class="sig">
+        <div class="sig-line"></div>
+        <div class="sig-title">Vice Chancellor</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
